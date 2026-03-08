@@ -2,6 +2,7 @@
     pageEncoding="UTF-8"%>
 <%@ page import="java.util.List" %>
 <%@ page import="prac.vo.BoardVo" %>
+
 <%
     List<BoardVo> boardList = (List<BoardVo>) request.getAttribute("boardList");
 %>
